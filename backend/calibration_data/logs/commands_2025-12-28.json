@@ -1,0 +1,6490 @@
+[
+  {
+    "timestamp": "2025-12-28T19:04:49.485189",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 65,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:04:49.715448",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 102,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:05:01.406410",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 74,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:05:05.732395",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 81,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:08:50.094053",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 109,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:08:50.294843",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 123,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:12:26.156387",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 63,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:12:26.375485",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 139,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:21:07.069447",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 126,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:21:07.302733",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 67,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:21:09.530996",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 113,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:21:09.600198",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 147,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:21:10.731000",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 120,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:21:18.225138",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 150,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:21:18.322254",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 84,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:21:19.454333",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 90,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:24:51.186128",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 94,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:24:51.430947",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 140,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:24:53.616030",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 163,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:24:53.692277",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 145,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:24:54.803384",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 148,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:25:15.709880",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 135,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:25:15.921094",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 146,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:11.338770",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 84,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:11.517541",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 104,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:13.711374",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 79,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:13.794807",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 50,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:33.620752",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 78,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:33.732840",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 144,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:42.393617",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 141,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:42.595407",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 80,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:46.998913",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 164,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:47.079202",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 175,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:48.266384",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 61,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:48.384889",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 54,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:48.502683",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 103,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:50.627661",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999314E-01",
+    "duration_ms": 187,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:50.904923",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000066E+00",
+    "duration_ms": 61,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:51.224185",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999226E-01",
+    "duration_ms": 200,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:51.530423",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999915E-01",
+    "duration_ms": 120,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:51.836266",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999910E-01",
+    "duration_ms": 149,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:52.169358",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000006E+00",
+    "duration_ms": 144,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:52.440730",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999961E-01",
+    "duration_ms": 135,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:52.759832",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000297E+00",
+    "duration_ms": 184,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:53.092982",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.998503E-01",
+    "duration_ms": 96,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:53.404864",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000060E+00",
+    "duration_ms": 140,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:53.752587",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 62,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:53.850001",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 74,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:55.960569",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999938E+00",
+    "duration_ms": 116,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:56.294225",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999940E+00",
+    "duration_ms": 170,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:56.655283",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000181E+00",
+    "duration_ms": 87,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:57.023232",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999971E+00",
+    "duration_ms": 182,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:57.349879",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999886E+00",
+    "duration_ms": 60,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:57.640751",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999864E+00",
+    "duration_ms": 81,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:57.960024",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999941E+00",
+    "duration_ms": 68,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:58.293572",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999802E+00",
+    "duration_ms": 130,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:58.620623",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000040E+00",
+    "duration_ms": 75,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:58.926254",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999925E+00",
+    "duration_ms": 168,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:59.245654",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 68,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:26:59.356161",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 175,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:01.439633",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999908E+00",
+    "duration_ms": 115,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:01.731474",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000006E+01",
+    "duration_ms": 149,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:02.043989",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000011E+01",
+    "duration_ms": 166,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:02.365228",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999769E+00",
+    "duration_ms": 113,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:02.698893",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000002E+01",
+    "duration_ms": 200,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:03.028592",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000019E+01",
+    "duration_ms": 87,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:03.328578",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999856E+00",
+    "duration_ms": 136,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:03.641396",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999990E+00",
+    "duration_ms": 144,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:03.960308",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999857E+00",
+    "duration_ms": 188,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:04.307944",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000007E+01",
+    "duration_ms": 58,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:04.620117",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 169,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:51.585335",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 198,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:51.702323",
+    "instrument": "dut",
+    "command": "RESET",
+    "response": null,
+    "duration_ms": 102,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:52.824001",
+    "instrument": "dut",
+    "command": "CONF_DC_VOLTAGE",
+    "response": null,
+    "duration_ms": 186,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:52.951993",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 92,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:53.060863",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 118,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:55.197171",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999259E-01",
+    "duration_ms": 74,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:55.474316",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999859E-01",
+    "duration_ms": 91,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:55.799164",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000036E+00",
+    "duration_ms": 195,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:56.093179",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.998294E-01",
+    "duration_ms": 196,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:56.431595",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.998902E-01",
+    "duration_ms": 140,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:56.737382",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000144E+00",
+    "duration_ms": 153,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:57.051590",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000228E+00",
+    "duration_ms": 92,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:57.346030",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999262E-01",
+    "duration_ms": 177,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:57.653908",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.997807E-01",
+    "duration_ms": 125,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:57.994558",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.998052E-01",
+    "duration_ms": 146,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:58.301984",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 179,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:27:58.383177",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 50,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:00.501156",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "4.999944E+00",
+    "duration_ms": 197,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:00.789827",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "4.999974E+00",
+    "duration_ms": 103,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:01.146957",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000018E+00",
+    "duration_ms": 54,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:01.466455",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "4.999821E+00",
+    "duration_ms": 117,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:01.757321",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000060E+00",
+    "duration_ms": 137,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:02.085989",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000054E+00",
+    "duration_ms": 156,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:02.435963",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "4.999931E+00",
+    "duration_ms": 82,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:02.736909",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000239E+00",
+    "duration_ms": 163,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:03.028179",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000083E+00",
+    "duration_ms": 151,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:03.347599",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000023E+00",
+    "duration_ms": 65,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:03.646288",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 126,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:03.766489",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 54,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:05.877107",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999989E+00",
+    "duration_ms": 110,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:06.161698",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000006E+01",
+    "duration_ms": 78,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:06.507473",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000009E+01",
+    "duration_ms": 146,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:06.806016",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000012E+01",
+    "duration_ms": 196,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:07.146484",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000018E+01",
+    "duration_ms": 186,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:07.440636",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999952E+00",
+    "duration_ms": 56,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:07.786034",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000004E+01",
+    "duration_ms": 79,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:08.088427",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000005E+01",
+    "duration_ms": 121,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:08.442645",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999897E+00",
+    "duration_ms": 123,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:08.766679",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999827E+00",
+    "duration_ms": 161,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:28:09.042311",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 182,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:03.999636",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 67,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:04.153846",
+    "instrument": "dut",
+    "command": "RESET",
+    "response": null,
+    "duration_ms": 162,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:05.324543",
+    "instrument": "dut",
+    "command": "CONF_DC_VOLTAGE",
+    "response": null,
+    "duration_ms": 141,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:05.419900",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 50,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:05.563862",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 115,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:07.727039",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999366E-01",
+    "duration_ms": 67,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:08.061040",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999909E-01",
+    "duration_ms": 67,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:08.411560",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999692E-01",
+    "duration_ms": 139,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:08.764050",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999665E-01",
+    "duration_ms": 167,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:09.135579",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000107E+00",
+    "duration_ms": 114,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:09.469476",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999877E-01",
+    "duration_ms": 152,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:09.807612",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000084E+00",
+    "duration_ms": 67,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:10.081877",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000059E+00",
+    "duration_ms": 99,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:10.407970",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000022E+00",
+    "duration_ms": 69,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:10.699687",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000038E+00",
+    "duration_ms": 106,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:10.984743",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 187,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:11.133711",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 86,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:13.278763",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "4.999877E+00",
+    "duration_ms": 196,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:13.567862",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000037E+00",
+    "duration_ms": 120,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:13.931099",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000036E+00",
+    "duration_ms": 178,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:14.288633",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000063E+00",
+    "duration_ms": 156,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:14.553684",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "4.999840E+00",
+    "duration_ms": 150,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:14.865898",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000137E+00",
+    "duration_ms": 131,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:15.144525",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "4.999900E+00",
+    "duration_ms": 120,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:15.451138",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000044E+00",
+    "duration_ms": 149,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:15.741203",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000045E+00",
+    "duration_ms": 129,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:16.037359",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "4.999997E+00",
+    "duration_ms": 75,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:16.338875",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 173,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:16.450771",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 87,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:18.604514",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999853E+00",
+    "duration_ms": 91,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:18.922708",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999891E+00",
+    "duration_ms": 157,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:19.269370",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000005E+01",
+    "duration_ms": 162,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:19.609666",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000003E+01",
+    "duration_ms": 79,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:19.907779",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999903E+00",
+    "duration_ms": 180,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:20.185378",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999887E+00",
+    "duration_ms": 171,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:20.487305",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999848E+00",
+    "duration_ms": 65,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:20.850533",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999914E+00",
+    "duration_ms": 161,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:21.190252",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000003E+01",
+    "duration_ms": 89,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:21.543669",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000004E+01",
+    "duration_ms": 163,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:40:21.875411",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 62,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:11.014184",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 58,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:11.202722",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 106,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:14.790520",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 146,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:14.937861",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 195,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:16.055844",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 182,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:16.197341",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 95,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:16.337099",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 188,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:18.504957",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000241E+00",
+    "duration_ms": 110,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:18.848454",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000094E+00",
+    "duration_ms": 123,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:19.206224",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999342E-01",
+    "duration_ms": 57,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:19.567256",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000124E+00",
+    "duration_ms": 79,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:19.894902",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999069E-01",
+    "duration_ms": 188,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:20.235790",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.998982E-01",
+    "duration_ms": 182,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:20.613522",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999494E-01",
+    "duration_ms": 73,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:20.924929",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999363E-01",
+    "duration_ms": 59,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:21.246817",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000028E+00",
+    "duration_ms": 92,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:21.583859",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999349E-01",
+    "duration_ms": 67,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:21.919415",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 51,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:22.074397",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 173,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:24.239165",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999951E+00",
+    "duration_ms": 67,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:24.566124",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999921E+00",
+    "duration_ms": 124,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:24.862622",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999812E+00",
+    "duration_ms": 98,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:25.204856",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000012E+00",
+    "duration_ms": 152,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:25.502811",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000083E+00",
+    "duration_ms": 165,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:25.860879",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999956E+00",
+    "duration_ms": 181,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:26.202555",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000007E+00",
+    "duration_ms": 60,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:26.596043",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000107E+00",
+    "duration_ms": 108,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:26.941662",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000033E+00",
+    "duration_ms": 98,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:27.285212",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000204E+00",
+    "duration_ms": 102,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:27.616806",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 146,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:27.741705",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 67,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:29.869655",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000016E+01",
+    "duration_ms": 200,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:30.184791",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000014E+01",
+    "duration_ms": 51,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:30.488520",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000012E+01",
+    "duration_ms": 182,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:30.849414",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000007E+01",
+    "duration_ms": 120,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:31.177797",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999903E+00",
+    "duration_ms": 129,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:31.510653",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999930E+00",
+    "duration_ms": 130,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:31.860561",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999931E+00",
+    "duration_ms": 66,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:32.200645",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000010E+01",
+    "duration_ms": 111,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:32.558860",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000021E+01",
+    "duration_ms": 150,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:32.902063",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000001E+01",
+    "duration_ms": 75,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:56:33.260178",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 126,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:57:51.005069",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 121,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:57:51.234561",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 109,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:57:54.459402",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 170,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:57:54.611009",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 113,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:57:55.805528",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 131,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:57:55.950785",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 165,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:57:56.083540",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 156,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:57:58.253379",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.998715E-01",
+    "duration_ms": 131,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:57:58.613979",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000084E+00",
+    "duration_ms": 71,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:57:58.930638",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999828E-01",
+    "duration_ms": 105,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:57:59.338055",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 130,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:57:59.576817",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 132,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:01.773509",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000006E+00",
+    "duration_ms": 134,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:02.168289",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999984E+00",
+    "duration_ms": 164,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:02.606511",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999995E+00",
+    "duration_ms": 59,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:03.009189",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 200,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:03.170307",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 160,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:05.365997",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000008E+01",
+    "duration_ms": 192,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:05.802902",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999927E+00",
+    "duration_ms": 78,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:06.175011",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000004E+01",
+    "duration_ms": 179,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:06.605907",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 101,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:46.359877",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 115,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:46.710492",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 116,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:49.956700",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 135,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:50.111505",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 73,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:51.343126",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 95,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:51.570221",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 120,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:51.760046",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 102,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:53.939980",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999082E-01",
+    "duration_ms": 118,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:54.315725",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000004E+00",
+    "duration_ms": 113,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:54.686097",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999527E-01",
+    "duration_ms": 77,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:55.043599",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 166,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:55.215689",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 144,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:57.391099",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999962E+00",
+    "duration_ms": 177,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:57.780852",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999980E+00",
+    "duration_ms": 163,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:58.180199",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000080E+00",
+    "duration_ms": 68,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:58.570119",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 115,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:58:58.759477",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 114,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:00.913743",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000002E+01",
+    "duration_ms": 194,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:01.288152",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999948E+00",
+    "duration_ms": 147,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:01.694969",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000011E+01",
+    "duration_ms": 113,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:02.112072",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 124,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:26.121642",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 133,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:26.277610",
+    "instrument": "dut",
+    "command": "RESET",
+    "response": null,
+    "duration_ms": 164,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:27.440243",
+    "instrument": "dut",
+    "command": "CONF_DC_VOLTAGE",
+    "response": null,
+    "duration_ms": 160,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:27.549494",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 144,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:27.691172",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 185,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:29.803065",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000085E+00",
+    "duration_ms": 197,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:30.154551",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999969E-01",
+    "duration_ms": 99,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:30.477255",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000075E+00",
+    "duration_ms": 72,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:30.789771",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000149E+00",
+    "duration_ms": 176,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:31.132054",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999206E-01",
+    "duration_ms": 185,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:31.491758",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999291E-01",
+    "duration_ms": 148,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:31.848484",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000151E+00",
+    "duration_ms": 94,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:32.238511",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000020E+00",
+    "duration_ms": 122,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:32.584997",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.998542E-01",
+    "duration_ms": 188,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:32.927224",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999607E-01",
+    "duration_ms": 60,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:33.236106",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 158,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:33.351707",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 200,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:35.510870",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000143E+00",
+    "duration_ms": 129,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:35.823036",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000124E+00",
+    "duration_ms": 82,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:36.181775",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000132E+00",
+    "duration_ms": 52,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:36.529774",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000125E+00",
+    "duration_ms": 189,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:36.893707",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000094E+00",
+    "duration_ms": 179,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:37.215980",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000187E+00",
+    "duration_ms": 159,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:37.556700",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "4.999975E+00",
+    "duration_ms": 92,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:37.903933",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "4.999907E+00",
+    "duration_ms": 152,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:38.277529",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000116E+00",
+    "duration_ms": 137,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:38.599838",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000051E+00",
+    "duration_ms": 99,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:38.919953",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 193,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:39.074606",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 158,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:41.233903",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000007E+01",
+    "duration_ms": 62,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:41.606746",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000004E+01",
+    "duration_ms": 171,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:41.948041",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999684E+00",
+    "duration_ms": 53,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:42.279489",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000017E+01",
+    "duration_ms": 132,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:42.615084",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000006E+01",
+    "duration_ms": 193,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:42.990735",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999888E+00",
+    "duration_ms": 177,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:43.335219",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999755E+00",
+    "duration_ms": 197,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:43.671308",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999868E+00",
+    "duration_ms": 200,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:44.027410",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999932E+00",
+    "duration_ms": 152,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:44.385121",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000003E+01",
+    "duration_ms": 105,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T19:59:44.756157",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 177,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:27.506491",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 95,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:27.735007",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 94,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:29.416392",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 190,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:29.536490",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 71,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:30.680413",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 153,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:30.835715",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 132,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:30.943738",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 98,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:33.071841",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999641E-01",
+    "duration_ms": 76,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:33.419467",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.998617E-01",
+    "duration_ms": 50,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:33.764480",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999603E-01",
+    "duration_ms": 64,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:34.132962",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000108E+00",
+    "duration_ms": 144,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:34.490260",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999280E-01",
+    "duration_ms": 99,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:34.832662",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.998974E-01",
+    "duration_ms": 163,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:35.181872",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000059E+00",
+    "duration_ms": 137,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:35.555064",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000009E+00",
+    "duration_ms": 81,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:35.928528",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000155E+00",
+    "duration_ms": 185,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:36.291944",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999763E-01",
+    "duration_ms": 178,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:36.609684",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 172,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:36.748841",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 63,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:38.924284",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000155E+00",
+    "duration_ms": 79,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:39.273829",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000121E+00",
+    "duration_ms": 131,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:39.614017",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000077E+00",
+    "duration_ms": 147,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:39.940114",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000050E+00",
+    "duration_ms": 134,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:40.294865",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000084E+00",
+    "duration_ms": 106,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:40.635916",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000063E+00",
+    "duration_ms": 120,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:40.992860",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000009E+00",
+    "duration_ms": 162,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:41.391081",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999954E+00",
+    "duration_ms": 130,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:41.772108",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999934E+00",
+    "duration_ms": 164,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:42.100606",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000030E+00",
+    "duration_ms": 138,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:42.450939",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 153,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:42.622299",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 156,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:44.810884",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999930E+00",
+    "duration_ms": 112,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:45.165794",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999973E+00",
+    "duration_ms": 170,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:45.537119",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000001E+01",
+    "duration_ms": 71,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:45.864158",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000013E+01",
+    "duration_ms": 179,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:46.239390",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000014E+01",
+    "duration_ms": 109,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:46.608915",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999913E+00",
+    "duration_ms": 66,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:46.949176",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999936E+00",
+    "duration_ms": 142,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:47.291391",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000011E+01",
+    "duration_ms": 194,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:47.630374",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000008E+01",
+    "duration_ms": 181,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:47.958767",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999915E+00",
+    "duration_ms": 197,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:00:48.305181",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 54,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:36.485249",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 134,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:36.686085",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 140,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:44.694117",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 152,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:44.835179",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 162,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:45.945360",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 132,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:46.086332",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 75,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:46.243996",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 61,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:48.347381",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000058E+00",
+    "duration_ms": 68,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:48.659536",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000024E+00",
+    "duration_ms": 115,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:49.018139",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.998396E-01",
+    "duration_ms": 95,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:49.329604",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000160E+00",
+    "duration_ms": 145,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:49.706033",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000190E+00",
+    "duration_ms": 180,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:50.034092",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000102E+00",
+    "duration_ms": 179,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:50.362148",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000058E+00",
+    "duration_ms": 55,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:50.722200",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999461E-01",
+    "duration_ms": 89,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:51.065471",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999484E-01",
+    "duration_ms": 180,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:51.408373",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000082E+00",
+    "duration_ms": 99,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:51.709018",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 80,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:51.833997",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 143,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:53.994321",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999992E+00",
+    "duration_ms": 149,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:54.338062",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000033E+00",
+    "duration_ms": 129,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:54.742966",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999910E+00",
+    "duration_ms": 60,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:55.087284",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999995E+00",
+    "duration_ms": 141,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:55.430423",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000051E+00",
+    "duration_ms": 109,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:55.820595",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000127E+00",
+    "duration_ms": 200,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:56.132289",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000091E+00",
+    "duration_ms": 132,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:56.492254",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999943E+00",
+    "duration_ms": 55,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:56.836399",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000076E+00",
+    "duration_ms": 145,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:57.208482",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999929E+00",
+    "duration_ms": 163,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:57.567025",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 50,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:57.722211",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 57,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:09:59.817938",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999840E+00",
+    "duration_ms": 168,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:00.163140",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999903E+00",
+    "duration_ms": 163,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:00.524059",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999857E+00",
+    "duration_ms": 128,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:00.850870",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999979E+00",
+    "duration_ms": 195,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:01.193937",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000008E+01",
+    "duration_ms": 167,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:01.522447",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999973E+00",
+    "duration_ms": 114,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:01.865448",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999878E+00",
+    "duration_ms": 109,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:02.207469",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999906E+00",
+    "duration_ms": 73,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:02.551289",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000012E+01",
+    "duration_ms": 158,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:02.908616",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000003E+01",
+    "duration_ms": 106,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:03.267016",
+    "instrument": "calibrator",
+    "command": "OUT 40.0V",
+    "response": null,
+    "duration_ms": 156,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:03.439425",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 137,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:05.579254",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "3.999969E+01",
+    "duration_ms": 198,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:05.925597",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.000005E+01",
+    "duration_ms": 175,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:06.252324",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.000006E+01",
+    "duration_ms": 70,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:06.581891",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.000002E+01",
+    "duration_ms": 123,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:06.928851",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "3.999999E+01",
+    "duration_ms": 167,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:07.253164",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "3.999996E+01",
+    "duration_ms": 74,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:07.565242",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "3.999994E+01",
+    "duration_ms": 54,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:07.940760",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.000017E+01",
+    "duration_ms": 142,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:08.299447",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "3.999998E+01",
+    "duration_ms": 89,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:08.609423",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "3.999975E+01",
+    "duration_ms": 130,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:10:08.935770",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 138,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:03.546195",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 57,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:03.805264",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 133,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:06.995341",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 157,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:07.163558",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 179,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:08.349563",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 59,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:08.521918",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 84,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:08.677522",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 156,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:10.837290",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000230E+00",
+    "duration_ms": 164,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:11.168071",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000046E+00",
+    "duration_ms": 195,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:11.558207",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.997158E-01",
+    "duration_ms": 179,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:11.935360",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 190,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:12.075945",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 188,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:14.227918",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999888E+00",
+    "duration_ms": 73,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:14.585358",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000046E+00",
+    "duration_ms": 81,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:14.927663",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999855E+00",
+    "duration_ms": 69,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:15.301229",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 109,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:15.457092",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 149,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:17.623573",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999921E+00",
+    "duration_ms": 93,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:18.012355",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000009E+01",
+    "duration_ms": 132,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:18.356035",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999939E+00",
+    "duration_ms": 152,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:12:18.712412",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 168,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:00.994749",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 151,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:01.103815",
+    "instrument": "dut",
+    "command": "RESET",
+    "response": null,
+    "duration_ms": 196,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:02.239264",
+    "instrument": "dut",
+    "command": "CONF_DC_VOLTAGE",
+    "response": null,
+    "duration_ms": 66,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:02.365208",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 104,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:02.520244",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 193,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:04.654847",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.998418E-01",
+    "duration_ms": 189,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:05.028796",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999668E-01",
+    "duration_ms": 56,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:05.417532",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999631E-01",
+    "duration_ms": 166,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:05.760894",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000062E+00",
+    "duration_ms": 146,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:06.101609",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000011E+00",
+    "duration_ms": 181,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:06.477330",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000063E+00",
+    "duration_ms": 174,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:06.818082",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000069E+00",
+    "duration_ms": 95,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:07.189790",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000022E+00",
+    "duration_ms": 114,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:07.532749",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999510E-01",
+    "duration_ms": 60,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:07.845927",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.998443E-01",
+    "duration_ms": 86,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:08.219647",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 128,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:18.022605",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 100,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:18.243438",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 108,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:19.842490",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 184,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:19.997704",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 198,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:21.127447",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 73,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:21.284519",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 124,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:21.457377",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 71,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:23.594481",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000053E+00",
+    "duration_ms": 157,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:23.954555",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000022E+00",
+    "duration_ms": 99,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:24.295453",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999895E-01",
+    "duration_ms": 95,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:24.637727",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999907E-01",
+    "duration_ms": 174,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:24.980797",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000014E+00",
+    "duration_ms": 53,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:25.324432",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000008E+00",
+    "duration_ms": 199,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:25.651398",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000046E+00",
+    "duration_ms": 51,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:26.008035",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000026E+00",
+    "duration_ms": 113,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:26.350549",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.998931E-01",
+    "duration_ms": 174,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:26.664511",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000029E+00",
+    "duration_ms": 95,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:18:27.004811",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 198,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:14.004574",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 97,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:14.272504",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 142,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:16.426703",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 180,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:16.567061",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 131,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:17.709373",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 74,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:17.866923",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 81,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:17.990334",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 68,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:20.170122",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000173E+00",
+    "duration_ms": 71,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:20.494264",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000108E+00",
+    "duration_ms": 92,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:20.820695",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999083E-01",
+    "duration_ms": 116,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:21.180739",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000100E+00",
+    "duration_ms": 179,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:21.494406",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999795E-01",
+    "duration_ms": 167,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:21.789239",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.998675E-01",
+    "duration_ms": 59,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:22.133688",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000047E+00",
+    "duration_ms": 93,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:22.508548",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.998756E-01",
+    "duration_ms": 146,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:22.899048",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000050E+00",
+    "duration_ms": 108,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:23.256605",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.998080E-01",
+    "duration_ms": 59,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:23.627143",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 100,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:33.167819",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 105,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:33.293532",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 153,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:34.414959",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 135,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:34.554622",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 116,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:34.724883",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 120,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:36.875939",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999557E-01",
+    "duration_ms": 143,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:37.203230",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999837E-01",
+    "duration_ms": 143,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:37.501063",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999208E-01",
+    "duration_ms": 66,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:37.848497",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999830E-01",
+    "duration_ms": 78,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:38.223088",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000099E+00",
+    "duration_ms": 62,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:38.583321",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999233E-01",
+    "duration_ms": 175,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:38.911339",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999010E-01",
+    "duration_ms": 121,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:39.283766",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000134E+00",
+    "duration_ms": 148,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:39.641237",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000123E+00",
+    "duration_ms": 148,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:39.997880",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000074E+00",
+    "duration_ms": 58,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:40.356045",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 123,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:40.543737",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 170,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:42.695518",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999885E+00",
+    "duration_ms": 182,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:43.020938",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999936E+00",
+    "duration_ms": 155,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:43.350112",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000075E+00",
+    "duration_ms": 114,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:43.694844",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999878E+00",
+    "duration_ms": 127,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:44.052533",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999807E+00",
+    "duration_ms": 124,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:44.413084",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000025E+00",
+    "duration_ms": 129,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:44.740222",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000085E+00",
+    "duration_ms": 179,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:45.054838",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999950E+00",
+    "duration_ms": 121,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:45.401297",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999990E+00",
+    "duration_ms": 186,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:45.744918",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000125E+00",
+    "duration_ms": 76,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:46.072894",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 54,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:46.167220",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 141,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:48.316840",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000002E+01",
+    "duration_ms": 148,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:48.667778",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000013E+01",
+    "duration_ms": 102,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:49.040455",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000014E+01",
+    "duration_ms": 128,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:49.397676",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999780E+00",
+    "duration_ms": 109,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:49.774251",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000010E+01",
+    "duration_ms": 166,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:50.117593",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000001E+01",
+    "duration_ms": 178,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:50.446081",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000001E+01",
+    "duration_ms": 156,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:50.775797",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999895E+00",
+    "duration_ms": 191,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:51.115953",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999929E+00",
+    "duration_ms": 181,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:51.473628",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999934E+00",
+    "duration_ms": 136,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:20:51.803182",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 93,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:22:59.584942",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 100,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:22:59.677067",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 52,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:00.829862",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 181,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:00.954421",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 99,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:01.078999",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 57,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:03.210322",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000046E+00",
+    "duration_ms": 169,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:03.490138",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000087E+00",
+    "duration_ms": 89,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:03.848313",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000123E+00",
+    "duration_ms": 100,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:04.176925",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000071E+00",
+    "duration_ms": 162,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:04.548772",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.998644E-01",
+    "duration_ms": 111,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:04.905803",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999238E-01",
+    "duration_ms": 183,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:05.295961",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000148E+00",
+    "duration_ms": 172,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:05.622739",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999217E-01",
+    "duration_ms": 171,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:05.935776",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000161E+00",
+    "duration_ms": 122,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:06.276952",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999575E-01",
+    "duration_ms": 138,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:06.637642",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 62,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:06.793607",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 58,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:08.926959",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999818E+00",
+    "duration_ms": 142,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:09.281938",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000113E+00",
+    "duration_ms": 145,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:09.623292",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999922E+00",
+    "duration_ms": 86,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:09.993844",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000031E+00",
+    "duration_ms": 143,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:10.334232",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000140E+00",
+    "duration_ms": 60,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:10.705763",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999920E+00",
+    "duration_ms": 158,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:11.065764",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000124E+00",
+    "duration_ms": 181,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:11.392481",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000138E+00",
+    "duration_ms": 135,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:11.737142",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000116E+00",
+    "duration_ms": 123,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:12.061651",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999804E+00",
+    "duration_ms": 181,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:12.402807",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 66,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:12.575729",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 64,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:14.718023",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000003E+01",
+    "duration_ms": 199,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:15.015597",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999918E+00",
+    "duration_ms": 184,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:15.403701",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999849E+00",
+    "duration_ms": 52,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:15.745938",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999973E+00",
+    "duration_ms": 114,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:16.104894",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999961E+00",
+    "duration_ms": 54,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:16.464969",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000011E+01",
+    "duration_ms": 134,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:16.824671",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999850E+00",
+    "duration_ms": 108,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:17.182628",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999993E+00",
+    "duration_ms": 147,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:17.567162",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000005E+01",
+    "duration_ms": 94,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:17.971167",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999940E+00",
+    "duration_ms": 183,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:23:18.363173",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 128,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:25:44.366967",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 65,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:25:44.600426",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 93,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:03.607255",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 111,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:03.841037",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 111,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:24.036767",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 68,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:24.270825",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Manufacturer,Fluke_8846A,DemoSerial123,1.0.0",
+    "duration_ms": 54,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:38.753528",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 69,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:38.939951",
+    "instrument": "dut",
+    "command": "RESET",
+    "response": null,
+    "duration_ms": 106,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:40.078965",
+    "instrument": "dut",
+    "command": "CONF_DC_VOLTAGE",
+    "response": null,
+    "duration_ms": 102,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:40.170872",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 76,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:40.311050",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 74,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:42.474670",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999655E-01",
+    "duration_ms": 170,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:42.816112",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000173E+00",
+    "duration_ms": 163,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:43.191068",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000013E+00",
+    "duration_ms": 150,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:43.550236",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000013E+00",
+    "duration_ms": 189,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:43.874827",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999701E-01",
+    "duration_ms": 154,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:44.216117",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000047E+00",
+    "duration_ms": 138,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:44.528271",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999864E-01",
+    "duration_ms": 55,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:44.870060",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.998973E-01",
+    "duration_ms": 159,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:45.229098",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999143E-01",
+    "duration_ms": 80,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:45.587967",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999523E-01",
+    "duration_ms": 112,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:45.947275",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 68,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:46.101353",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 190,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:48.266702",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000004E+00",
+    "duration_ms": 178,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:48.611973",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "4.999828E+00",
+    "duration_ms": 86,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:48.939065",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000035E+00",
+    "duration_ms": 135,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:49.298437",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "4.999714E+00",
+    "duration_ms": 52,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:49.641911",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "4.999997E+00",
+    "duration_ms": 151,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:50.013955",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000233E+00",
+    "duration_ms": 178,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:50.356356",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000083E+00",
+    "duration_ms": 63,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:50.673061",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000048E+00",
+    "duration_ms": 164,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:51.016090",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "4.999973E+00",
+    "duration_ms": 55,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:51.358929",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "5.000129E+00",
+    "duration_ms": 76,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:51.718909",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 59,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:51.860849",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 106,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:53.998309",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999897E+00",
+    "duration_ms": 137,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:54.353941",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999892E+00",
+    "duration_ms": 195,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:54.774883",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999999E+00",
+    "duration_ms": 109,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:55.131718",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999969E+00",
+    "duration_ms": 74,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:55.475217",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000003E+01",
+    "duration_ms": 96,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:55.831696",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000005E+01",
+    "duration_ms": 81,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:56.189348",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999933E+00",
+    "duration_ms": 111,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:56.547164",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999929E+00",
+    "duration_ms": 160,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:56.873646",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000006E+01",
+    "duration_ms": 66,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:57.232648",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000003E+01",
+    "duration_ms": 183,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:26:57.559016",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 51,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:41.780611",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 113,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:41.902759",
+    "instrument": "dut",
+    "command": "RESET",
+    "response": null,
+    "duration_ms": 145,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:43.045012",
+    "instrument": "dut",
+    "command": "CONF_DC_VOLTAGE",
+    "response": null,
+    "duration_ms": 67,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:43.202050",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 139,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:43.359034",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 97,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:45.470890",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000127E+00",
+    "duration_ms": 51,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:45.798987",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000012E+00",
+    "duration_ms": 163,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:46.127915",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999983E-01",
+    "duration_ms": 133,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:46.457224",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000050E+00",
+    "duration_ms": 168,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:46.800328",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999666E-01",
+    "duration_ms": 108,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:47.159123",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.998589E-01",
+    "duration_ms": 124,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:47.502760",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000022E+00",
+    "duration_ms": 128,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:47.847259",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000015E+00",
+    "duration_ms": 167,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:48.186996",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "1.000028E+00",
+    "duration_ms": 195,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:48.549337",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999456E-01",
+    "duration_ms": 199,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:48.908448",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 103,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:27:57.555551",
+    "instrument": "calibrator",
+    "command": "OUT 10V",
+    "response": null,
+    "duration_ms": 168,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:28:02.706180",
+    "instrument": "calibrator",
+    "command": "OUT 10V, 60HZ",
+    "response": null,
+    "duration_ms": 62,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:28:06.210944",
+    "instrument": "dut",
+    "command": "CONF_DC_VOLTAGE",
+    "response": null,
+    "duration_ms": 191,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:28:13.411642",
+    "instrument": "dut",
+    "command": "READ",
+    "response": "9.999923E+00",
+    "duration_ms": 170,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:28:16.765205",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 74,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:28:18.849251",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 139,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:28:23.297955",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 175,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:28:26.463411",
+    "instrument": "calibrator",
+    "command": "OUT 10V, 60HZ",
+    "response": null,
+    "duration_ms": 153,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:28:31.337043",
+    "instrument": "calibrator",
+    "command": "OUT 10V, 60HZ",
+    "response": null,
+    "duration_ms": 87,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:24.795501",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 89,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:25.012692",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 122,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:28.046136",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 90,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:28.228976",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 141,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:29.373303",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 98,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:29.500892",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 83,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:29.634750",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 53,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:31.773577",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999821E-01",
+    "duration_ms": 158,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:32.132221",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000006E+00",
+    "duration_ms": 72,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:32.519704",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000082E+00",
+    "duration_ms": 87,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:32.859587",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000248E+00",
+    "duration_ms": 173,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:33.211399",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000006E+00",
+    "duration_ms": 82,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:33.558044",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999737E-01",
+    "duration_ms": 175,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:33.917515",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000029E+00",
+    "duration_ms": 93,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:34.243268",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999675E-01",
+    "duration_ms": 58,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:34.578311",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000090E+00",
+    "duration_ms": 192,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:34.867779",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999253E-01",
+    "duration_ms": 180,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:35.258330",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 119,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:35.366343",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 136,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:37.501616",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000125E+00",
+    "duration_ms": 120,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:37.845411",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000058E+00",
+    "duration_ms": 191,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:38.173392",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000074E+00",
+    "duration_ms": 161,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:38.517578",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000162E+00",
+    "duration_ms": 177,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:38.890202",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999988E+00",
+    "duration_ms": 64,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:39.218623",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999915E+00",
+    "duration_ms": 52,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:39.546079",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999947E+00",
+    "duration_ms": 150,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:39.903352",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000040E+00",
+    "duration_ms": 176,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:40.263764",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000128E+00",
+    "duration_ms": 102,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:40.590213",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999996E+00",
+    "duration_ms": 185,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:40.932487",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 143,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:41.052920",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 116,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:43.205060",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000007E+01",
+    "duration_ms": 172,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:43.542208",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999993E+00",
+    "duration_ms": 170,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:43.871320",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999936E+00",
+    "duration_ms": 121,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:44.185458",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999909E+00",
+    "duration_ms": 192,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:44.539616",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000013E+01",
+    "duration_ms": 155,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:44.859195",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000003E+01",
+    "duration_ms": 80,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:45.197667",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000008E+01",
+    "duration_ms": 56,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:45.535614",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000008E+01",
+    "duration_ms": 177,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:45.887077",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999960E+00",
+    "duration_ms": 140,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:46.185738",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999955E+00",
+    "duration_ms": 155,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:35:46.492933",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 167,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:00.928585",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 99,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:01.145803",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 134,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:06.972487",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 56,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:07.174033",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 161,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:08.320920",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 67,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:08.461694",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 60,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:08.570897",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 119,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:10.715872",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999976E-01",
+    "duration_ms": 65,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:11.041928",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000007E+00",
+    "duration_ms": 119,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:11.400283",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999341E-01",
+    "duration_ms": 100,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:11.771500",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999469E-01",
+    "duration_ms": 101,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:12.129367",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999867E-01",
+    "duration_ms": 74,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:12.471962",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000045E+00",
+    "duration_ms": 65,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:12.815924",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000097E+00",
+    "duration_ms": 51,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:13.173846",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000004E+00",
+    "duration_ms": 93,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:13.548163",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000083E+00",
+    "duration_ms": 150,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:13.860064",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999361E-01",
+    "duration_ms": 67,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:14.189777",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 102,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:14.298145",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 50,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:16.445683",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999991E+00",
+    "duration_ms": 183,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:16.818813",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000056E+00",
+    "duration_ms": 91,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:17.175780",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999922E+00",
+    "duration_ms": 179,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:17.549858",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000046E+00",
+    "duration_ms": 78,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:17.863955",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000001E+00",
+    "duration_ms": 66,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:18.223691",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000160E+00",
+    "duration_ms": 149,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:18.549977",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999994E+00",
+    "duration_ms": 166,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:18.877575",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000039E+00",
+    "duration_ms": 83,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:19.201765",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999883E+00",
+    "duration_ms": 145,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:19.561848",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000053E+00",
+    "duration_ms": 120,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:19.889254",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 162,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:20.013975",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 118,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:22.179600",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999922E+00",
+    "duration_ms": 169,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:22.537234",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000001E+01",
+    "duration_ms": 117,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:22.896737",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999880E+00",
+    "duration_ms": 118,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:23.209727",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000009E+01",
+    "duration_ms": 150,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:23.566585",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000016E+01",
+    "duration_ms": 73,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:23.910990",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999978E+00",
+    "duration_ms": 95,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:24.238990",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999984E+00",
+    "duration_ms": 105,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:24.568931",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000002E+01",
+    "duration_ms": 173,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:24.881837",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000007E+01",
+    "duration_ms": 170,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:25.254751",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999954E+00",
+    "duration_ms": 78,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:49:25.614026",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 125,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:38.090543",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 115,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:38.386092",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 150,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:39.569537",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 120,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:39.711331",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 194,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:40.849052",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 95,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:41.004176",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 66,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:41.159865",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 155,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:43.294339",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000084E+00",
+    "duration_ms": 113,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:43.622989",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000030E+00",
+    "duration_ms": 138,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:43.966090",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999798E-01",
+    "duration_ms": 142,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:44.308544",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999783E-01",
+    "duration_ms": 69,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:44.665610",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000012E+00",
+    "duration_ms": 172,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:45.024272",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000002E+00",
+    "duration_ms": 174,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:45.366055",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999676E-01",
+    "duration_ms": 100,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:45.722111",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999291E-01",
+    "duration_ms": 188,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:46.050406",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.997517E-01",
+    "duration_ms": 78,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:46.361318",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999053E-01",
+    "duration_ms": 118,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:46.750185",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 159,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:46.906593",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 77,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:49.062095",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999893E+00",
+    "duration_ms": 73,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:49.406450",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000094E+00",
+    "duration_ms": 110,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:49.776330",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999993E+00",
+    "duration_ms": 178,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:50.104133",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000021E+00",
+    "duration_ms": 84,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:50.448427",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999914E+00",
+    "duration_ms": 150,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:50.793235",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999933E+00",
+    "duration_ms": 102,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:51.135001",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999847E+00",
+    "duration_ms": 145,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:51.476417",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999882E+00",
+    "duration_ms": 154,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:51.802178",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000012E+00",
+    "duration_ms": 76,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:52.099798",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000094E+00",
+    "duration_ms": 185,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:52.439704",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 122,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:52.578992",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 150,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:54.737939",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000003E+01",
+    "duration_ms": 160,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:55.050275",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000002E+01",
+    "duration_ms": 151,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:55.392583",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000017E+01",
+    "duration_ms": 155,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:55.779642",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999909E+00",
+    "duration_ms": 177,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:56.105315",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999981E+00",
+    "duration_ms": 66,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:56.461077",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000008E+01",
+    "duration_ms": 53,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:56.816987",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000022E+01",
+    "duration_ms": 63,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:57.172569",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000012E+01",
+    "duration_ms": 114,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:57.532182",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000009E+01",
+    "duration_ms": 143,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:57.839089",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000000E+01",
+    "duration_ms": 73,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T20:57:58.211340",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 160,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:25.601360",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 104,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:25.849562",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 140,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:27.421709",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 191,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:27.528825",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 131,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:28.633707",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 153,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:28.790444",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 172,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:28.915212",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 87,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:31.063717",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000133E+00",
+    "duration_ms": 145,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:31.404212",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000055E+00",
+    "duration_ms": 57,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:31.745053",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999772E-01",
+    "duration_ms": 158,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:32.120485",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000095E+00",
+    "duration_ms": 117,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:32.510400",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000086E+00",
+    "duration_ms": 101,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:32.853413",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000092E+00",
+    "duration_ms": 55,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:33.192490",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000049E+00",
+    "duration_ms": 96,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:33.538227",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000035E+00",
+    "duration_ms": 124,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:33.908841",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000067E+00",
+    "duration_ms": 179,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:34.270304",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000027E+00",
+    "duration_ms": 195,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:34.567479",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 128,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:46.871492",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 197,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:47.012272",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 186,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:48.147905",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 172,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:48.305176",
+    "instrument": "calibrator",
+    "command": "OUT 5.0V",
+    "response": null,
+    "duration_ms": 139,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:48.442410",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 83,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:50.610503",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000158E+00",
+    "duration_ms": 102,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:50.921888",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "5.000050E+00",
+    "duration_ms": 184,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:51.248224",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999988E+00",
+    "duration_ms": 158,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:51.560403",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999873E+00",
+    "duration_ms": 130,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:51.917940",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "4.999936E+00",
+    "duration_ms": 134,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:01:52.232415",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 76,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:02:06.788115",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 106,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:02:06.928100",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 187,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:02:08.084019",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 195,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:02:08.238495",
+    "instrument": "calibrator",
+    "command": "OUT 10.0V",
+    "response": null,
+    "duration_ms": 97,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:02:08.379775",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 136,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:02:10.546866",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999854E+00",
+    "duration_ms": 80,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:02:10.889407",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 86,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:06:58.634833",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 92,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:06:58.881289",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 131,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:07:01.199417",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 101,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:07:01.309525",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 63,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:07:02.449808",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 121,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:07:02.558625",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 197,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:07:02.715272",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 168,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:07:04.836536",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999075E-01",
+    "duration_ms": 104,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:07:05.177684",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999477E-01",
+    "duration_ms": 104,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:07:05.504754",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999862E-01",
+    "duration_ms": 76,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:07:05.848461",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999301E-01",
+    "duration_ms": 53,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:07:06.221753",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000004E+00",
+    "duration_ms": 102,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:07:06.595581",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.998593E-01",
+    "duration_ms": 196,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:07:06.936670",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999918E-01",
+    "duration_ms": 143,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:07:07.262001",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000228E+00",
+    "duration_ms": 170,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:07:07.637374",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000069E+00",
+    "duration_ms": 196,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:07:07.978492",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000175E+00",
+    "duration_ms": 153,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:07:08.321468",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 118,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:05.961468",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 139,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:06.239509",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 119,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:20.478495",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 143,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:20.663473",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 66,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:21.781832",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 177,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:21.968994",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 95,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:22.124391",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 135,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:24.301784",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999654E-01",
+    "duration_ms": 92,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:24.628588",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999564E-01",
+    "duration_ms": 193,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:24.969489",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000043E+00",
+    "duration_ms": 185,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:25.373686",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.998957E-01",
+    "duration_ms": 122,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:25.732011",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000091E+00",
+    "duration_ms": 93,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:26.102825",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999037E-01",
+    "duration_ms": 174,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:26.469879",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999874E-01",
+    "duration_ms": 73,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:26.826794",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000098E+00",
+    "duration_ms": 125,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:27.166849",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000087E+00",
+    "duration_ms": 73,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:27.521775",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000188E+00",
+    "duration_ms": 80,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:08:27.896255",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 147,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:50.750151",
+    "instrument": "calibrator",
+    "command": "*IDN?",
+    "response": "Fluke,5522A,1234567,1.2.3",
+    "duration_ms": 116,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:50.983944",
+    "instrument": "dut",
+    "command": "*IDN?",
+    "response": "Agilent,34461A,MY12345678,A.02.14-02.40-02.14-00.49-02-01",
+    "duration_ms": 131,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:52.833496",
+    "instrument": "calibrator",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 69,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:52.942215",
+    "instrument": "dut",
+    "command": "*RST",
+    "response": null,
+    "duration_ms": 188,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:54.066778",
+    "instrument": "dut",
+    "command": "CONF:VOLT:DC",
+    "response": null,
+    "duration_ms": 70,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:54.221316",
+    "instrument": "calibrator",
+    "command": "OUT 1.0V",
+    "response": null,
+    "duration_ms": 63,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:54.375878",
+    "instrument": "calibrator",
+    "command": "OPER",
+    "response": null,
+    "duration_ms": 118,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:56.519323",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.998721E-01",
+    "duration_ms": 61,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:56.877100",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000107E+00",
+    "duration_ms": 171,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:57.203010",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999827E-01",
+    "duration_ms": 91,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:57.497095",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000062E+00",
+    "duration_ms": 108,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:57.839354",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000161E+00",
+    "duration_ms": 101,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:58.185082",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999878E-01",
+    "duration_ms": 174,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:58.541779",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.998990E-01",
+    "duration_ms": 140,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:58.885144",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.999718E-01",
+    "duration_ms": 147,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:59.248256",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "1.000001E+00",
+    "duration_ms": 135,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:59.558055",
+    "instrument": "dut",
+    "command": "READ?",
+    "response": "9.997774E-01",
+    "duration_ms": 173,
+    "status": "success"
+  },
+  {
+    "timestamp": "2025-12-28T21:17:59.897980",
+    "instrument": "calibrator",
+    "command": "STBY",
+    "response": null,
+    "duration_ms": 164,
+    "status": "success"
+  }
+]
